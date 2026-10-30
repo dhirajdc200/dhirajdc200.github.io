@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Server &amp; Active Directory Home Lab | Dhiraj D C</title>
+<meta name="description" content="Case study: Dhiraj D C's Windows Server 2025 Core and Active Directory home lab in VirtualBox, with architecture, build steps and lessons for IT support.">
+<meta name="author" content="Dhiraj D C">
+<meta name="keywords" content="IT support, help desk, desktop support, service desk, Toronto, GTA, Windows, Active Directory, home lab">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Windows Server &amp; AD Home Lab | Dhiraj D C">
+<meta property="og:description" content="Aspiring IT Support Specialist in Toronto with nearly four years of hands-on device troubleshooting and customer support experience.">
+<meta property="og:url" content="https://dhirajdc200.github.io/homelab.html">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316181d'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%234ade80' text-anchor='middle'%3EDC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo mono" aria-label="Dhiraj D C, home">dhiraj<span>.dc</span></a>
+    <span class="status mono" aria-hidden="true"><i class="dot"></i>Toronto, ON</span>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+    <nav id="nav-links" class="links mono" aria-label="Primary">
+      <a href="index.html">home</a><a href="index.html#about">about</a><a href="index.html#experience">experience</a><a href="index.html#projects">projects</a><a href="homelab.html" class="active" aria-current="page">home lab</a><a href="index.html#certifications">certs</a><a href="index.html#contact">contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero lab-hero">
+  <div class="wrap">
+    <a class="back mono" href="index.html#projects">&larr; back to projects</a>
+    <div class="chips"><span class="chip mono">2026</span><span class="chip mono live"><i class="dot"></i>ACTIVE LAB</span><span class="chip mono">case study</span></div>
+    <h1>Windows Server &amp; Active Directory Home Lab<span class="accent">.</span></h1>
+    <p class="intro">I built a small virtual network to learn how a domain controller, DNS and client machines work together. These are the systems behind most help desk tickets about sign-ins, accounts and connectivity.</p>
+    <nav class="toc mono" aria-label="On this page">
+      <a href="#overview">overview</a><a href="#environment">environment</a><a href="#architecture">architecture</a><a href="#build">build steps</a><a href="#screenshots">screenshots</a><a href="#troubleshooting">troubleshooting log</a><a href="#next">planned next</a><a href="#learned">what I learned</a>
+    </nav>
+  </div>
+</section>
+
+<section id="overview" class="section tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Overview</h2><span class="mono muted">01</span></div>
+    <div class="prose lab-prose">
+      <p><strong>Goal:</strong> practice the server side of IT support hands-on. I wanted to set up Active Directory and DNS from scratch on Windows Server 2025 Core (no desktop GUI), connect a Windows 10 Pro client over an isolated virtual network, and learn to troubleshoot it when something doesn't connect.</p>
+      <p><strong>Result:</strong> a working single-domain lab, <code>dhirajlab.local</code>, with domain controller <code>DC01</code> at a static <code>192.168.10.10</code>, DNS, user accounts in AD, and tested connectivity between the server and client VMs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="environment" class="section alt tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Environment &amp; Technologies</h2><span class="mono muted">02</span></div>
+    <div class="config">
+      <div class="cfg-table">
+        <h4 class="mono">Lab configuration</h4>
+        <dl class="mono">
+          <div><dt>Hypervisor</dt><dd>Oracle VirtualBox</dd></div>
+          <div><dt>Server OS</dt><dd>Windows Server 2025 Core</dd></div>
+          <div><dt>Hostname</dt><dd>DC01</dd></div>
+          <div><dt>Roles</dt><dd>AD DS, DNS</dd></div>
+          <div><dt>Domain / forest</dt><dd>dhirajlab.local</dd></div>
+          <div><dt>Server IP</dt><dd>192.168.10.10 (static)</dd></div>
+          <div><dt>Client</dt><dd>Windows 10 Pro VM</dd></div>
+          <div><dt>Network</dt><dd>Isolated internal network</dd></div>
+        </dl>
+      </div>
+      <div class="cfg-table">
+        <h4 class="mono">Technologies used</h4>
+        <ul class="tags mono"><li>Oracle VirtualBox</li><li>Windows Server 2025 Core</li><li>Windows 10 Pro</li><li>Active Directory Domain Services</li><li>DNS</li><li>Static IP addressing</li><li>Windows networking</li><li>ping</li><li>ipconfig</li></ul>
+        <p class="small" style="margin-top:16px">Credentials are intentionally left off this page. The lab IP and domain are private VirtualBox values with no internet exposure.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="architecture" class="section tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Architecture</h2><span class="mono muted">03</span></div>
+    <div class="case">
+        <figure class="diagram">
+        <div class="scroll" tabindex="0" role="region" aria-label="Home lab diagram, scrollable">
+        <svg viewBox="0 0 760 240" role="img" aria-labelledby="dg-t dg-d">
+          <title id="dg-t">Home lab architecture</title>
+          <desc id="dg-d">A Windows 10 Pro client VM connects through a VirtualBox virtual network to a Windows Server 2025 Core domain controller named DC01 running AD DS and DNS for the dhirajlab.local domain.</desc>
+          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#16181d"/></marker></defs>
+          <rect x="1" y="1" width="758" height="238" rx="12" fill="#fbfaf7" stroke="#d6d4cc" stroke-dasharray="6 6"/>
+          <text x="20" y="26" font-family="JetBrains Mono, monospace" font-size="12" fill="#6b6b63">Oracle VirtualBox host</text>
+          <g font-family="JetBrains Mono, monospace" text-anchor="middle">
+            <rect x="30" y="60" width="190" height="130" rx="10" fill="#fff" stroke="#16181d" stroke-width="1.5"/>
+            <rect x="85" y="80" width="80" height="50" rx="4" fill="none" stroke="#16181d" stroke-width="1.5"/><path d="M110 140h30M125 130v10" stroke="#16181d" stroke-width="1.5"/>
+            <text x="125" y="165" font-size="14" font-weight="700" fill="#16181d">Windows 10 Pro</text>
+            <text x="125" y="182" font-size="11" fill="#6b6b63">client VM</text>
+            <rect x="285" y="85" width="190" height="80" rx="40" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5"/>
+            <text x="380" y="120" font-size="14" font-weight="700" fill="#14532d">Virtual Network</text>
+            <text x="380" y="140" font-size="11" fill="#166534">isolated internal network</text>
+            <rect x="540" y="50" width="190" height="150" rx="10" fill="#fff" stroke="#16181d" stroke-width="1.5"/>
+            <text x="635" y="80" font-size="14" font-weight="700" fill="#16181d">Windows Server 2025</text>
+            <text x="635" y="97" font-size="11" fill="#6b6b63">Core · DC01 · 192.168.10.10</text>
+            <rect x="560" y="112" width="70" height="30" rx="6" fill="#16181d"/><text x="595" y="132" font-size="12" fill="#fff">AD DS</text>
+            <rect x="640" y="112" width="70" height="30" rx="6" fill="#16181d"/><text x="675" y="132" font-size="12" fill="#fff">DNS</text>
+            <text x="635" y="175" font-size="11" fill="#6b6b63">dhirajlab.local</text>
+          </g>
+          <path d="M220 125H280" stroke="#16181d" stroke-width="2" marker-end="url(#ar)"/>
+          <path d="M475 125H535" stroke="#16181d" stroke-width="2" marker-end="url(#ar)"/>
+        </svg>
+        </div>
+        <figcaption class="mono">Windows 10 Client &rarr; Virtual Network &rarr; Windows Server 2025 (AD DS + DNS)</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="build" class="section alt tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Step-by-Step Build</h2><span class="mono muted">04</span></div>
+    <p class="small" style="margin-bottom:18px">Only completed steps are listed here. Future work is under <a href="#next">Planned next</a>.</p>
+    <ol class="build">
+      <li class="reveal"><h3>Created the virtual machines</h3><p>Set up two VMs in Oracle VirtualBox: Windows Server 2025 Core for the server and Windows 10 Pro for the client.</p></li>
+      <li class="reveal"><h3>Installed and configured Server 2025 Core</h3><p>Installed Windows Server 2025 in Core mode and configured it from the command line.</p></li>
+      <li class="reveal"><h3>Configured virtual networking</h3><p>Connected the server and client VMs on an isolated internal network so they could communicate with each other.</p></li>
+      <li class="reveal"><h3>Set a static IP and DNS</h3><p>Gave the server the static address <code>192.168.10.10</code> and configured DNS, which a domain controller needs to work reliably.</p></li>
+      <li class="reveal"><h3>Installed AD DS and created the forest</h3><p>Added Active Directory Domain Services and created the <code>dhirajlab.local</code> forest and domain, with <code>DC01</code> as the domain controller.</p></li>
+      <li class="reveal"><h3>Created users in Active Directory</h3><p>Added user accounts to the domain.</p></li>
+      <li class="reveal"><h3>Tested and troubleshot connectivity</h3><p>Checked addressing and reachability between the VMs with <code>ipconfig</code> and <code>ping</code>, and fixed communication problems along the way.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="screenshots" class="section tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Screenshot Gallery</h2><span class="mono muted">05</span></div>
+    <p class="small" style="margin-bottom:18px">Placeholders: screenshots coming soon.</p>
+    <!--
+      HOW TO ADD SCREENSHOTS
+      1. Save images in assets/lab/ using these names (or your own):
+         01-server-core.png, 02-static-ip-dns.png, 03-adds-forest.png, 04-ad-users.png, 05-ping-ipconfig.png, 06-virtualbox-network.png
+      2. Replace the <div class="shot-ph">…</div> in a figure with:
+         <img src="assets/lab/01-server-core.png" alt="Describe what the screenshot shows" loading="lazy">
+      3. Before uploading, check that no password, recovery key or other credential is visible.
+    -->
+    <div class="gallery">
+      <figure class="shot"><div class="shot-ph mono" aria-hidden="true">[ placeholder ]<br>assets/lab/01-server-core.png</div><figcaption>Server 2025 Core configuration on DC01</figcaption></figure>
+      <figure class="shot"><div class="shot-ph mono" aria-hidden="true">[ placeholder ]<br>assets/lab/02-static-ip-dns.png</div><figcaption>Static IP 192.168.10.10 and DNS settings</figcaption></figure>
+      <figure class="shot"><div class="shot-ph mono" aria-hidden="true">[ placeholder ]<br>assets/lab/03-adds-forest.png</div><figcaption>AD DS forest and domain: dhirajlab.local</figcaption></figure>
+      <figure class="shot"><div class="shot-ph mono" aria-hidden="true">[ placeholder ]<br>assets/lab/04-ad-users.png</div><figcaption>User accounts created in Active Directory</figcaption></figure>
+      <figure class="shot"><div class="shot-ph mono" aria-hidden="true">[ placeholder ]<br>assets/lab/05-ping-ipconfig.png</div><figcaption>Connectivity test with ping and ipconfig</figcaption></figure>
+      <figure class="shot"><div class="shot-ph mono" aria-hidden="true">[ placeholder ]<br>assets/lab/06-virtualbox-network.png</div><figcaption>VirtualBox internal network settings</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="troubleshooting" class="section alt tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Troubleshooting Log</h2><span class="mono muted">06</span></div>
+    <p class="small" style="margin-bottom:22px">Real issues I ran into while building the lab, and how I worked through them.</p>
+    <!-- To add a screenshot to a case, replace its <div class="shot-ph">…</div> with <img src="assets/lab/your-file.png" alt="…" loading="lazy">. Check that no credentials are visible first. -->
+    <div class="cases">
+      <article class="case-card reveal" id="case-1">
+        <header><span class="case-no mono">CASE 01</span><span class="chip mono live"><i class="dot"></i>RESOLVED</span></header>
+        <h3>VirtualBox VM failed to start</h3>
+        <dl class="case-dl">
+          <div><dt class="mono">Problem</dt><dd>The Windows Server VM was aborting instead of starting. VirtualBox reported the error <code>VERR_PDM_USB_NAME_CLASH</code>.</dd></div>
+          <div><dt class="mono">What I checked</dt><dd>The VirtualBox USB configuration and related VM settings.</dd></div>
+          <div><dt class="mono">Resolution</dt><dd>Disabled USB support, worked through VirtualBox installation and configuration issues, and cleaned up the VM configuration.</dd></div>
+          <div><dt class="mono">Result</dt><dd>The VM started successfully and I continued installing Windows Server.</dd></div>
+          <div><dt class="mono">Skill shown</dt><dd><ul class="tags mono"><li>Reading error codes</li><li>Methodical isolation</li><li>Virtualization settings</li></ul></dd></div>
+        </dl>
+        <figure class="shot case-shot"><div class="shot-ph mono" aria-hidden="true">Screenshot coming soon:<br>VirtualBox error dialog</div></figure>
+      </article>
+      <article class="case-card reveal" id="case-2">
+        <header><span class="case-no mono">CASE 02</span><span class="chip mono live"><i class="dot"></i>RESOLVED</span></header>
+        <h3>VirtualBox Extension Pack &amp; USB configuration</h3>
+        <dl class="case-dl">
+          <div><dt class="mono">Problem</dt><dd>Ran into VirtualBox Extension Pack and USB-related configuration problems.</dd></div>
+          <div><dt class="mono">What I checked</dt><dd>The VirtualBox settings and the installation itself.</dd></div>
+          <div><dt class="mono">Resolution</dt><dd>Worked through the settings and installation issues until they were resolved.</dd></div>
+          <div><dt class="mono">Result</dt><dd>The problem was fixed and I continued building the lab.</dd></div>
+          <div><dt class="mono">Skill shown</dt><dd><ul class="tags mono"><li>Software installation troubleshooting</li><li>Persistence</li><li>VirtualBox configuration</li></ul></dd></div>
+        </dl>
+        <figure class="shot case-shot"><div class="shot-ph mono" aria-hidden="true">Screenshot coming soon:<br>VirtualBox USB / Extension Pack settings</div></figure>
+      </article>
+      <article class="case-card reveal" id="case-3">
+        <header><span class="case-no mono">CASE 03</span><span class="chip mono live"><i class="dot"></i>VERIFIED</span></header>
+        <h3>Virtual network connectivity</h3>
+        <dl class="case-dl">
+          <div><dt class="mono">Problem</dt><dd>The Windows 10 client and the Windows Server 2025 domain controller (AD DS + DNS, <code>dhirajlab.local</code>) needed to communicate over the lab network.</dd></div>
+          <div><dt class="mono">What I checked</dt><dd>Static addressing on the domain controller (<code>192.168.10.10</code>) and the virtual client network setup, then connectivity tests with <code>ping</code> between the server and the client.</dd></div>
+          <div><dt class="mono">Resolution</dt><dd>Configured static addressing and the virtual client network.</dd></div>
+          <div><dt class="mono">Result</dt><dd>Network communication between the Windows Server and the Windows 10 client was established.</dd></div>
+          <div><dt class="mono">Skill shown</dt><dd><ul class="tags mono"><li>TCP/IP basics</li><li>Static IP &amp; DNS</li><li>Connectivity testing</li></ul></dd></div>
+        </dl>
+        <figure class="shot case-shot"><div class="shot-ph mono" aria-hidden="true">Screenshot coming soon:<br>ping between DC01 and the Windows 10 client</div></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="next" class="section tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>Planned Next</h2><span class="mono muted">07</span></div>
+    <div class="panel planned">
+      <h4 class="mono">Roadmap <span class="chip mono small-chip">not done yet</span></h4>
+      <ul class="todo">
+        <li>Create organizational units (OUs) and organize users</li>
+        <li>Create and apply Group Policy objects</li>
+        <li>Join the Windows 10 client to the domain</li>
+        <li>Remote administration of the server</li>
+        <li>More advanced troubleshooting scenarios</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="learned" class="section alt tight">
+  <div class="wrap">
+    <div class="sec-head"><h2>What I Learned &amp; Why It Matters</h2><span class="mono muted">08</span></div>
+    <div class="case-grid">
+      <div class="panel"><h4 class="mono">What I learned</h4><p>How AD DS and DNS depend on each other, why a domain controller needs a static IP, how to work in Server Core without a GUI, and how to troubleshoot networking in order (IP settings, adapter and virtual network, DNS, then connectivity) instead of guessing.</p></div>
+      <div class="panel"><h4 class="mono">Why it matters for IT support</h4><p>Many help desk tickets, such as "I can't sign in", "my password expired" or "I can't reach the server", come back to Active Directory, DNS or basic IP settings. Having built and debugged these myself, I understand what's behind those tickets and where to start looking.</p></div>
+    </div>
+    <div class="cta center-cta"><a class="btn dark" href="index.html#contact">Get in touch <span aria-hidden="true">&rarr;</span></a><a class="btn ghost" href="index.html#projects">Back to projects</a></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot mono"><span>&copy; <span id="year">2026</span> Dhiraj D C · Toronto, ON</span><a href="#top">back to top &uarr;</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
