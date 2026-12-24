@@ -13,5 +13,5 @@ export const certifications: Certification[] = [
     published: true,
   },
   { name: "CompTIA A+", issuer: "CompTIA", status: "In progress", published: true },
-  { name: "Google AI Essentials", issuer: "Google, on Coursera", status: "Planned", published: true },
+  { name: "Google AI Essentials", issuer: "Google, on Coursera", status: "In progress", published: true },
 ];
