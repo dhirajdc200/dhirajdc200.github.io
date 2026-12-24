@@ -1,0 +1,16 @@
+node_modules/
+build/
+.react-router/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.claude/
+
+# Kept on your computer only
+docs/CONTENT-CHECKLIST.md
+_archive/
+
+# Made by `npm run zip` and `npm test`
+release/
+test-results/

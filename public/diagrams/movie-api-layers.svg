@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Request path through the Movie REST API. Edit in VS Code, Inkscape or Figma. -->
+  <text x="40" y="86" font-size="18" font-weight="400" fill="#F1F5F9" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">GET /api/movies/:id</text>
+  <text x="40" y="112" font-size="16" font-weight="400" fill="#A3B3C9" text-anchor="start" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Request</text>
+  <rect x="28" y="150" width="152" height="130" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="104" y="207" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Router</text>
+  <text x="104" y="234" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">matches the path</text>
+  <rect x="224" y="150" width="152" height="130" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="300" y="207" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Controller</text>
+  <text x="300" y="234" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">runs the action</text>
+  <rect x="420" y="150" width="152" height="130" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="496" y="207" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Model</text>
+  <text x="496" y="234" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">validates data</text>
+  <path d="M616 172 v86 c0 12 34 22 76 22 s76 -10 76 -22 v-86" fill="#17243A" stroke="#60A5FA" stroke-width="2"/>
+  <ellipse cx="692" cy="172" rx="76" ry="22" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <text x="692" y="226" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">MongoDB</text>
+  <text x="692" y="250" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Atlas</text>
+  <path d="M184 200 H216" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 193 L218 200 L209 207" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M380 200 H412" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M405 193 L414 200 L405 207" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M576 200 H608" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M601 193 L610 200 L601 207" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 232 H220" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M195 225 L186 232 L195 239" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M384 232 H416" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M391 225 L382 232 L391 239" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M580 232 H612" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M587 225 L578 232 L587 239" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M692 290 V346 H104 V296" fill="none" stroke="#33486A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+  <rect x="270" y="326" width="260" height="40" rx="8" fill="#0B1322" stroke="#33486A" stroke-width="2"/>
+  <text x="400" y="352" font-size="16" font-weight="400" fill="#22D3EE" text-anchor="middle" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">200 OK  or  404</text>
+  <text x="400" y="396" font-size="16" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">JSON response</text>
+</svg>

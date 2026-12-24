@@ -1,0 +1,27 @@
+/* The resume sheet: always dark text on white, on screen and on paper. */
+.sheet {
+  --text: #111827; --muted: #3f4a5a; --line: #c9d1dc; --accent: #17458f;
+  color-scheme: light; --font-heading: var(--font-body);
+  background: #fff; color: var(--text);
+  max-width: 52rem; margin-inline: auto; padding: clamp(1.5rem, 5vw, 3.5rem);
+  font-size: 0.97rem; line-height: 1.5;
+}
+.sheet h2 { font-size: 2rem; font-weight: 600; letter-spacing: 0; }
+.sheet h3 { font-size: 1.02rem; color: var(--accent); border-bottom: 1px solid var(--line); padding-bottom: 0.25rem; margin: 1.3rem 0 0.55rem; letter-spacing: 0; }
+.sheet h4 { font-family: var(--font-body); font-size: 0.97rem; letter-spacing: 0; line-height: 1.4; }
+.sheet ul { list-style: disc; padding-left: 1.15rem; }
+.sheet .entry { break-inside: avoid; }
+.sheet .entry + .entry { margin-top: 0.75rem; }
+.sheet a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+
+@page { size: Letter; margin: 0.55in 0.65in; }
+@media print {
+  body { background: #fff !important; }
+  .no-print, header.site, footer.site, .progress { display: none !important; }
+  .wrap, .section { padding: 0 !important; max-width: none !important; }
+  .sheet { padding: 0; max-width: none; font-size: 9.6pt; line-height: 1.38; }
+  .sheet h2 { font-size: 20pt; }
+  .sheet h3 { font-size: 10.5pt; margin: 8pt 0 4pt; break-after: avoid; }
+  .sheet h4 { font-size: 9.6pt; }
+  .sheet .entry + .entry { margin-top: 5pt; }
+}

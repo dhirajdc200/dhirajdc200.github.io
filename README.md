@@ -1,44 +1,60 @@
-# Dhiraj D C: IT Support Portfolio (v4)
+# Dhiraj DC, portfolio
 
-A static portfolio site: plain HTML, CSS and a little JavaScript. There is no build step. The only outside resource is Google Fonts, and the site falls back to system fonts if they don't load.
+A personal portfolio built with React, TypeScript, Vite and Tailwind CSS. It builds to plain HTML files, so it runs on any web host, with no server, database, paid service or API key.
 
-```
-index.html                  main page
-homelab.html                home lab case study (fill in the Troubleshooting Log templates)
-styles.css                  design
-script.js                   config (SHOW_PHONE), certifications list, mobile nav, animations
-assets/Dhiraj_DC_Resume.pdf resume used by the download buttons
-assets/lab/                 put home lab screenshots here
-```
+## Run it
 
-## Open it locally
-1. Unzip the folder.
-2. Double-click `index.html`. It opens in your browser; no server is needed.
+You need [Node.js](https://nodejs.org) 22 or newer.
 
-## Common edits
-- **Show the phone number:** in `script.js`, change `const SHOW_PHONE = false;` to `true`.
-- **Add or remove a certification:** edit the `CERTS` array at the top of `script.js`. To restore an entry, uncomment it.
-- **Add home lab screenshots:** save images in `assets/lab/` and follow the HTML comment above the `shots` block in `index.html`.
-- **Update the resume:** replace `assets/Dhiraj_DC_Resume.pdf` with a new file of the same name.
-
-## Deploy free with GitHub Pages (URL: https://dhirajdc200.github.io)
-1. Sign in to GitHub as **dhirajdc200**.
-2. Click **New repository**. Name it exactly `dhirajdc200.github.io` and set it to **Public**, then click **Create repository**.
-3. On the new repo page, click **uploading an existing file**. Drag in the *contents* of this folder (`index.html`, `styles.css`, `script.js`, `README.md`, `assets/`), not the folder itself.
-4. Click **Commit changes**.
-5. Go to **Settings → Pages**. Under *Build and deployment*, choose **Deploy from a branch**, set the branch to `main` and the folder to `/ (root)`, then click **Save**.
-6. Wait 1–2 minutes, then open https://dhirajdc200.github.io.
-7. Add the link to your resume, your LinkedIn *Featured* section and your job applications.
-
-Using git instead:
-```
-git init && git add . && git commit -m "Portfolio"
-git branch -M main
-git remote add origin https://github.com/dhirajdc200/dhirajdc200.github.io.git
-git push -u origin main
+```powershell
+npm install
+npm run dev
 ```
 
-## Deploy free with Netlify Drop
-1. Go to https://app.netlify.com/drop.
-2. Drag this whole folder onto the page. You get a live URL right away.
-3. Create a free account to keep the site. You can rename it under **Site settings → Change site name**.
+Open http://localhost:5173. Drafts are visible here, marked "Draft, not public".
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Local site that updates as you edit, drafts included |
+| `npm run build` | Builds the public site into `build/client` |
+| `npm run preview` | Shows the built site at http://localhost:4173, as a host would serve it |
+| `npm run typecheck` | Finds missing or misspelled fields in the content files |
+| `npm test` | Checks the built site in Chrome or Edge |
+| `npm run images` | Makes web images, icons and social cards from `assets-original` |
+| `npm run resume` | Makes the resume PDF from the resume page (build first) |
+| `npm run zip` | Packs the full source into `release/portfolio-source.zip` |
+
+## Where things are
+
+```text
+src/content/       Everything you write: profile, skills, experience, projects, journal
+src/pages/         One file per page
+src/components/    Reusable pieces
+src/layouts/       Header and footer
+src/styles/        theme.css has all colours and fonts
+src/utils/         Drafts filter, search metadata, dates, cursor and scroll effects
+src/types/         The shape of each content file
+public/            Files served as they are: images, diagrams, resume
+assets-original/   Full-size originals
+scripts/           Image, resume, test, preview and zip tools
+docs/              Guides
+```
+
+## Guides
+
+- [Maintenance](docs/MAINTENANCE.md): how to change anything
+- [Deployment](docs/DEPLOYMENT.md): GitHub Pages, custom domains, other hosts, backups
+- [Assets and licences](docs/ASSETS.md)
+- [Test report](docs/TEST-REPORT.md)
+
+## Technical choices
+
+**React Router with prerendering.** A plain Vite and React site sends an empty page that JavaScript fills in, which is weaker for search engines and gives every shared link the same preview. React Router is open source, uses Vite, and writes a finished HTML file for each page.
+
+**CSS instead of an animation library.** The few animations here don't justify the extra download.
+
+**Markdown for the journal.** Articles are plain files you could move to any other system.
+
+**No contact form.** A form on a static site needs an outside service to deliver messages. The options are in the [deployment guide](docs/DEPLOYMENT.md#contact-form-options).

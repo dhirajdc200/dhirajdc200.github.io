@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Active Directory home lab. Edit in VS Code, Inkscape or Figma. -->
+  <rect x="28" y="28" width="744" height="394" rx="18" fill="none" stroke="#33486A" stroke-width="2" stroke-dasharray="7 7"/>
+  <text x="54" y="64" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="start" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Oracle VirtualBox host</text>
+  <rect x="64" y="104" width="252" height="282" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <rect x="125" y="130" width="130" height="78" rx="8" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <path d="M190 209 v14 M168 223 h44" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 160 h80 M150 178 h50" fill="none" stroke="#33486A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="190" y="262" font-size="20" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Windows 10 Pro</text>
+  <text x="190" y="288" font-size="16" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Client machine</text>
+  <text x="190" y="350" font-size="15" font-weight="400" fill="#22D3EE" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Domain join planned</text>
+  <rect x="484" y="104" width="252" height="282" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <rect x="545" y="128" width="130" height="26" rx="5" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="560" cy="141" r="3.5" fill="#22D3EE"/>
+  <circle cx="572" cy="141" r="3.5" fill="#60A5FA"/>
+  <path d="M627 141 h34" fill="none" stroke="#33486A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="545" y="160" width="130" height="26" rx="5" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="560" cy="173" r="3.5" fill="#22D3EE"/>
+  <circle cx="572" cy="173" r="3.5" fill="#60A5FA"/>
+  <path d="M627 173 h34" fill="none" stroke="#33486A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="545" y="192" width="130" height="26" rx="5" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="560" cy="205" r="3.5" fill="#22D3EE"/>
+  <circle cx="572" cy="205" r="3.5" fill="#60A5FA"/>
+  <path d="M627 205 h34" fill="none" stroke="#33486A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="610" y="262" font-size="20" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Windows Server 2025</text>
+  <text x="610" y="287" font-size="16" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Core edition</text>
+  <text x="610" y="316" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">DC01</text>
+  <text x="610" y="338" font-size="15" font-weight="400" fill="#F1F5F9" text-anchor="middle" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">192.168.10.10</text>
+  <rect x="514" y="352" width="92" height="24" rx="6" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <text x="560" y="370" font-size="15" font-weight="600" fill="#22D3EE" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">AD DS</text>
+  <rect x="614" y="352" width="92" height="24" rx="6" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <text x="660" y="370" font-size="15" font-weight="600" fill="#22D3EE" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">DNS</text>
+  <path d="M316 200 H484" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="316" cy="200" r="5" fill="#60A5FA"/>
+  <circle cx="484" cy="200" r="5" fill="#60A5FA"/>
+  <text x="400" y="182" font-size="16" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Internal</text>
+  <text x="400" y="226" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">isolated,</text>
+  <text x="400" y="246" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">no internet</text>
+  <text x="400" y="407" font-size="16" font-weight="400" fill="#F1F5F9" text-anchor="middle" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">dhirajlab.local</text>
+</svg>

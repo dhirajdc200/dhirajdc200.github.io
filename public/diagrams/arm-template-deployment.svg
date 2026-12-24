@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- ARM template deployment. Edit in VS Code, Inkscape or Figma. -->
+  <path d="M48 96 h150 l42 42 v216 h-192 z" fill="#17243A" stroke="#60A5FA" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M198 96 v42 h42" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="72" y="178" font-size="18" font-weight="400" fill="#22D3EE" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">{</text>
+  <text x="92" y="204" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">"parameters"</text>
+  <text x="92" y="230" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">"variables"</text>
+  <text x="92" y="256" font-size="15" font-weight="400" fill="#F1F5F9" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">"resources"</text>
+  <text x="92" y="282" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">"outputs"</text>
+  <text x="72" y="308" font-size="18" font-weight="400" fill="#22D3EE" text-anchor="start" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">}</text>
+  <text x="144" y="388" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">JSON template</text>
+  <path d="M240 226 H306" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M299 219 L308 226 L299 233" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="316" y="158" width="176" height="136" rx="12" fill="#17243A" stroke="#22D3EE" stroke-width="2"/>
+  <text x="404" y="210" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Azure Resource</text>
+  <text x="404" y="234" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Manager</text>
+  <text x="404" y="266" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">validates, deploys</text>
+  <path d="M492 226 H548" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M541 219 L550 226 L541 233" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="560" y="96" width="200" height="258" rx="14" fill="none" stroke="#33486A" stroke-width="2" stroke-dasharray="7 7"/>
+  <rect x="584" y="122" width="152" height="58" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <path d="M602 144 h26 M602 158 h16" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="684" y="157" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">resource</text>
+  <rect x="584" y="196" width="152" height="58" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <path d="M602 218 h26 M602 232 h16" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="684" y="231" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">resource</text>
+  <rect x="584" y="270" width="152" height="58" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <path d="M602 292 h26 M602 306 h16" fill="none" stroke="#60A5FA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="684" y="305" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">resource</text>
+  <text x="660" y="388" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Resource group</text>
+</svg>

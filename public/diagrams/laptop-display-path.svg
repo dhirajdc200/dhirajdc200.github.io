@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Display path inside a laptop. Edit in VS Code, Inkscape or Figma. -->
+  <path d="M60 92 h270 a12 12 0 0 1 12 12 v176 h-294 v-176 a12 12 0 0 1 12 -12 z" fill="#17243A" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="68" y="110" width="254" height="152" rx="4" fill="#0F1A2C" stroke="#22D3EE" stroke-width="2"/>
+  <text x="195" y="182" font-size="20" font-weight="600" fill="#22D3EE" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">OLED panel</text>
+  <text x="195" y="208" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">replaced</text>
+  <path d="M48 280 h294 l28 74 a8 8 0 0 1 -8 10 h-334 a8 8 0 0 1 -8 -10 z" fill="#17243A" stroke="#60A5FA" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="130" y="300" width="130" height="42" rx="6" fill="#0F1A2C" stroke="#33486A" stroke-width="2"/>
+  <text x="195" y="327" font-size="16" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Graphics</text>
+  <path d="M195 300 V264" fill="none" stroke="#22D3EE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188 273 L195 264 L202 273" fill="none" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="210" y="293" font-size="13" font-weight="400" fill="#A3B3C9" text-anchor="start" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">display cable</text>
+  <path d="M260 321 H440 V200 H506" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M499 193 L508 200 L499 207" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="394" y="304" width="92" height="34" rx="8" fill="#0B1322" stroke="#60A5FA" stroke-width="2"/>
+  <text x="440" y="327" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">port</text>
+  <rect x="518" y="104" width="232" height="164" rx="8" fill="#17243A" stroke="#60A5FA" stroke-width="2"/>
+  <text x="634" y="182" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">External monitor</text>
+  <text x="634" y="208" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">checked separately</text>
+  <path d="M634 270 v34 M590 304 h88" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

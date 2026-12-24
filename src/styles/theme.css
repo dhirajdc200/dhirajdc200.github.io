@@ -1,0 +1,48 @@
+/*
+ * Colours, fonts and corners for the whole site.
+ * Change a value here and every page follows. Check contrast after changing
+ * text colours: https://webaim.org/resources/contrastchecker/
+ */
+:root {
+  --font-heading: "Cormorant Variable", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  --font-code: "JetBrains Mono Variable", Consolas, monospace;
+}
+
+:root,
+:root[data-theme="dark"],
+.ink {
+  color-scheme: dark;
+  --bg: #080d16;
+  --surface: #0e1624;
+  --card: #131d2c;
+  --line: #263449;
+  --text: #f1f5f9;
+  --muted: #a3b1c6;
+  --accent: #60a5fa;
+  --accent-strong: #8dbffc;
+  --on-accent: #06101f;
+  --signal: #22d3ee;
+  --tint: #10203c;
+  --plate: #121d30;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f4f5f7;
+  --surface: #e7ebf1;
+  --card: #ffffff;
+  --line: #c3ccd8;
+  --text: #080d16;
+  --muted: #46566d;
+  --accent: #1a56cc;
+  --accent-strong: #123f99;
+  --on-accent: #ffffff;
+  --signal: #0b6b82;
+  --tint: #cbdcf7;
+  --plate: #0b1322;
+}
+
+/* Sections that are always navy. In the dark theme they lift slightly instead. */
+.ink { background: var(--bg); color: var(--text); }
+:root[data-theme="dark"] .ink { --bg: #0f1828; }

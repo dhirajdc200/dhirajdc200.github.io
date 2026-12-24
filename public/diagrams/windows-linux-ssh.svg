@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- SSH from Windows to Ubuntu. Edit in VS Code, Inkscape or Figma. -->
+  <rect x="40" y="90" width="240" height="270" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <rect x="95" y="116" width="130" height="78" rx="8" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <path d="M160 195 v14 M138 209 h44" fill="none" stroke="#60A5FA" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 142 h40 M120 160 h70" fill="none" stroke="#33486A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="160" y="250" font-size="20" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Windows host</text>
+  <text x="160" y="276" font-size="16" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">PuTTY</text>
+  <text x="160" y="328" font-size="15" font-weight="400" fill="#22D3EE" text-anchor="middle" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">private key</text>
+  <rect x="520" y="90" width="240" height="270" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <rect x="575" y="116" width="130" height="26" rx="5" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="590" cy="129" r="3.5" fill="#22D3EE"/>
+  <circle cx="602" cy="129" r="3.5" fill="#60A5FA"/>
+  <path d="M657 129 h34" fill="none" stroke="#33486A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="575" y="148" width="130" height="26" rx="5" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="590" cy="161" r="3.5" fill="#22D3EE"/>
+  <circle cx="602" cy="161" r="3.5" fill="#60A5FA"/>
+  <path d="M657 161 h34" fill="none" stroke="#33486A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="575" y="180" width="130" height="26" rx="5" fill="#0F1A2C" stroke="#60A5FA" stroke-width="2"/>
+  <circle cx="590" cy="193" r="3.5" fill="#22D3EE"/>
+  <circle cx="602" cy="193" r="3.5" fill="#60A5FA"/>
+  <path d="M657 193 h34" fill="none" stroke="#33486A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="640" y="250" font-size="20" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Ubuntu</text>
+  <text x="640" y="276" font-size="16" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">VirtualBox machine</text>
+  <text x="640" y="328" font-size="15" font-weight="400" fill="#22D3EE" text-anchor="middle" font-family="'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace">public key</text>
+  <path d="M280 150 H520" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M280 206 H520" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="136" font-size="16" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Encrypted SSH session</text>
+  <path d="M302 169 H496" fill="none" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"/>
+  <path d="M491 162 L500 169 L491 176" fill="none" stroke="#F1F5F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M304 187 H498" fill="none" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"/>
+  <path d="M309 180 L300 187 L309 194" fill="none" stroke="#F1F5F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="234" font-size="15" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">commands and files</text>
+  <path d="M210 322 H590" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+  <rect x="352" y="304" width="96" height="36" rx="8" fill="#0B1322" stroke="#22D3EE" stroke-width="2"/>
+  <text x="400" y="328" font-size="16" font-weight="400" fill="#22D3EE" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">key pair</text>
+</svg>

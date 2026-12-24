@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <!-- Support ticket workflow. Edit in VS Code, Inkscape or Figma. -->
+  <rect x="36" y="60" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="120" y="97" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Intake</text>
+  <text x="120" y="121" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">who and what</text>
+  <rect x="316" y="60" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="400" y="97" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Identify</text>
+  <text x="400" y="121" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">symptom or cause</text>
+  <rect x="596" y="60" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="680" y="97" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Gather</text>
+  <text x="680" y="121" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">what changed?</text>
+  <path d="M204 102 H306" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M299 95 L308 102 L299 109" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M484 102 H586" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M579 95 L588 102 L579 109" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M680 144 V176" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M673 169 L680 178 L687 169" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="596" y="186" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="680" y="223" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Troubleshoot</text>
+  <text x="680" y="247" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">one test at a time</text>
+  <path d="M596 228 H494" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M501 221 L492 228 L501 235" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M400 176 L486 228 L400 280 L314 228 Z" fill="#17243A" stroke="#22D3EE" stroke-width="2"/>
+  <text x="400" y="234" font-size="17" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Resolved?</text>
+  <path d="M314 228 H214" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M221 221 L212 228 L221 235" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="262" y="214" font-size="15" font-weight="600" fill="#22D3EE" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Yes</text>
+  <rect x="36" y="186" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="120" y="223" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Document</text>
+  <text x="120" y="247" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">what worked</text>
+  <path d="M120 270 V312" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M113 305 L120 314 L127 305" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="36" y="322" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="120" y="359" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Close</text>
+  <text x="120" y="383" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">confirm with user</text>
+  <path d="M400 280 V312" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M393 305 L400 314 L407 305" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="424" y="302" font-size="15" font-weight="600" fill="#22D3EE" text-anchor="start" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">No</text>
+  <rect x="316" y="322" width="168" height="84" rx="12" fill="#17243A" stroke="#33486A" stroke-width="2"/>
+  <text x="400" y="359" font-size="18" font-weight="600" fill="#F1F5F9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">Escalate</text>
+  <text x="400" y="383" font-size="14" font-weight="400" fill="#A3B3C9" text-anchor="middle" font-family="'Inter Variable', Inter, 'Segoe UI', Arial, sans-serif">with full notes</text>
+</svg>
